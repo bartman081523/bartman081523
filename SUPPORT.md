@@ -3,6 +3,8 @@
 Thank you for supporting open-source systems, firmware, and research tooling.
 All options below are **free platforms** or **direct crypto** — **no GitHub Sponsors and no PayPal**.
 
+**Hosted donation page:** [bartman081523.github.io/donate](https://bartman081523.github.io/donate/)
+
 ---
 
 ## Free Platforms
@@ -17,6 +19,7 @@ Established free donation platforms available for support (handle: `bartman08152
 | **Buy Me a Coffee** | One-time & support | Free | [buymeacoffee.com/bartman081523](https://www.buymeacoffee.com/bartman081523) |
 
 > Note: Please confirm the profile is active on the platform before donating.
+> Ready-to-paste profile copy for each platform: [donations/PLATFORM-PROFILES.md](donations/PLATFORM-PROFILES.md).
 
 ---
 
